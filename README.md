@@ -8,8 +8,7 @@ Installation guide
 
 1. Download the repo files  (```Code``` >> ```Download ZIP```).
 2. Go to ```C:\Program Files\BlueJ\lib\stylesheets``` and rename the ```stylesheets``` folder to ```Original Stylesheets``` (for making your own backup).
-3. Extract the ```stylesheets``` folder from the ```.zip``` file to the ```lib``` folder 
-   (This new ```stylesheets``` folder replaces the old stylesheets folder).
+3. Extract the ```stylesheets``` files (.css) from the ```.zip``` file to the ```lib``` folder.
 4. Close BlueJ if open and start BlueJ again.
 
 -----------------------------------------------------------------------------------------------
