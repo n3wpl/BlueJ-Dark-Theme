@@ -1,7 +1,7 @@
 # BlueJ-Dark-Mode-Theme
 BlueJ Dark Mode theme. 
-This theme is more comprehensive than its predecessors (windows that have not been repainted in the other themes are now darkly colored),
-and unlike the other themes it also contains prominent color markings for the different frames in the code editor (similar to the idea of painting the frames in the default theme)
+This theme is basically the default theme but all white has been changed to dark shades of gray and black, whilst the cursor got switched to white, so you see where you are.
+No Witchcraft, no crazy themes that make you go numb, just from white to black.
 
 Installation guide
 -----------------------------------------------------------------------------------------------
